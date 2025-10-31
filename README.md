@@ -1,0 +1,2 @@
+# Hybrid-Prophet-XGBoost-Model-for-Quota-wise-Passenger-Demand-Forecasting-in-Indian-Railways
+Designed and implemented a hybrid Prophet–XGBoost model to forecast passenger demand across quotas and classes.  Conducted extensive data cleaning, analysis, and feature engineering on real railway quota data.  Compared multiple models (Linear Regression, XGBoost, Prophet) and selected the hybrid approach for best accuracy.  
